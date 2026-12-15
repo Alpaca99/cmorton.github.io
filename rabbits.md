@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "My Rabbits"
-permalink: https://cmorton.github.io/rabbits/rabbits.md
+permalink: https://cmorton.github.io/rabbits.md
 ---
 
 <img src="./images/Yog (2).jpg" width="100" />
