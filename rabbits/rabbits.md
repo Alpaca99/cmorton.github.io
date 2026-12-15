@@ -2,7 +2,8 @@ layout: page
 title: "My Rabbits"
 permalink: https://cmorton.github.io/rabbits/rabbits.md
 
-[<img src="./images/Az.jpg" width="30" />]
+[<img src="./images/Yog (2).jpg" width="100" />]
+[<img src="./images/Az.jpg" width="100" />]
 <img width="1166" height="2072" alt="2a93bbd8-3dcb-4f30-9d3d-f420c76a4f6b" src="https://github.com/user-attachments/assets/acd1a8fa-6b26-4f9a-8c3c-423030392e5e" />
 
 <img width="1080" height="1920" alt="7f278d75-795f-4f08-9630-9a0c91d3bfc8" src="https://github.com/user-attachments/assets/7a103e16-973c-4558-954a-81d605fdea8d" />
