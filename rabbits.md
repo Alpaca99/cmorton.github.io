@@ -1,6 +1,6 @@
 layout: page
 title: "My Rabbits"
-permalink: /cmorton.github.io/rabbits
+permalink: https://cmorton.github.io/rabbits
 
 <img width="1166" height="2072" alt="2a93bbd8-3dcb-4f30-9d3d-f420c76a4f6b" src="https://github.com/user-attachments/assets/acd1a8fa-6b26-4f9a-8c3c-423030392e5e" />
 
