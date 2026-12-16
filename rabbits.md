@@ -8,19 +8,19 @@ title: "My Rabbits"
 Yog (Yog-Sothoth Morton, The Key and The Gate)\
 Age: Approx. 8 years old\
 Weight: 8lb\
-Favorite Food: Dandelion\
+Favorite Food: Dandelion
 
 <img src="./images/Az.jpg" width="200" />\
 Az (Azathoth Morton, The Dreamer)\
 Age: Approx 8 years old\
 Weight: 8lb\
-Favorite Food: Apple\
+Favorite Food: Apple
 
-<img src="./images/Miska.jpg" width="200" />
+<img src="./images/Miska.jpg" width="200" />\
 Miska (Miskatonic University Morton)\
 Age: Approx. 5 years old\
 Weight: 6lb\
-Favorite Food: Cilantro\
+Favorite Food: Cilantro
 
 <img src="./images/Milky.jpg" width="200" />\
 Milky (Milk Morton)\
