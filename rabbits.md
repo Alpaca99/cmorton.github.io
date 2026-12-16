@@ -1,9 +1,14 @@
 ---
 layout: page
+theme: midnight
 title: "My Rabbits"
 ---
 
 <img src="./images/Yog (2).jpg" width="200" />
+Yog (Yog-Sothoth Morton, The Key and The Gate)\
+Age: Approx. 8 years old\
+Weight: 8lb\
+Favorite Food: Dandelion\
 <img src="./images/Az.jpg" width="200" />
 <img src="./images/Miska.jpg" width="200" />
 <img src="./images/Milky.jpg" width="200" />
