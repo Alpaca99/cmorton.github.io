@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "My Rabbits"
-permalink: https://alpaca99.github.io/cmorton.github.io/rabbits.html
+permalink: https://alpaca99.github.io/cmorton.github.io/rabbits.md
 ---
 
 <img src="./images/Yog (2).jpg" width="100" />
