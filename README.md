@@ -1,4 +1,4 @@
 # cmorton.github.io
 
 [My Rabbits!](https://alpaca99.github.io/cmorton.github.io//rabbits/rabbits.html)
-[My Rabbits!](/rabbits.md)
+<a href="rabbits.md">My Rabbits!</a>
