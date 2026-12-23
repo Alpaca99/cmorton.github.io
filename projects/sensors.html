@@ -17,6 +17,21 @@
         font-size: 16px;
         text-align: left;
       }
+      .subcontainer {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        background-color: #181818;
+        padding: 10px;
+        width = 20%;
+      }
+      .subcontainer div {
+        display: flex;
+        background-color: #F5F5F5;
+        border: 0px;
+        padding: 10px;
+        font-size: 16px;
+        text-align: left;
+      }
       .header{
         display: flex;
         justify-content: space-around;
@@ -70,13 +85,13 @@
   </div>
 
   <div class="container">
-    <div width: 40%;>
+    <div class="subcontainer">
       <p style="font-size: 20px">
         <strong>Three-Axis Sensors for Fingertips</strong><br>
         <img src="./images/fingertip_3axis.PNG" width="250" />
       </p>
     </div>
-    <div width: 40%;>
+    <div class="subcontainer">
       <p>
         Sensor Specifications<br>
         <table>
@@ -96,7 +111,7 @@
           </tr>
         </table>
       <br>
-      test
+      testt
     </p>
     </div>
   </div>
