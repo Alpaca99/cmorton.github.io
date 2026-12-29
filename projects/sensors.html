@@ -86,6 +86,41 @@
   <div class="container">
     <div>
       <p style="font-size: 20px">
+        <strong>Base Three-Axis Sensor</strong><br>
+        <!-- <img src="./images/fingertip_3axis.PNG" width="250" /> -->
+      </p>
+    </div>
+    <div>
+      Placeholder information until Springer Nature recovers.
+      <p>
+        <br><br>Sensor Specifications<br>
+        <table style="width: 450px">
+          <tr>
+            <th>Range</th>
+            <th>Sensitivity</th>
+            <th>Thickness</th>
+            <th>Resolution</th>
+            <th>Refresh Rate</th>
+            <th>Dimensions</th>
+          </tr>
+          <tr>
+            <td>0.0064-1.75&nbsp;N</td>
+            <td></td>
+            <td>2.3&nbsp;mm</td>
+            <td>5&nbsp;mm</td>
+            <td>34&nbsp;Hz</td>
+            <td>7.5 x 17.5&nbsp;mm<sup>2</sup></td>
+          </tr>
+        </table>
+      <br>
+      These three-axis sensors are adapted from the base design to fit around the more complex curvature of a humanoid fingertip, in collaboration with the <a href="https://blinclab.ca/">BLINC lab</a> at the University of Alberta. I lead the overall integration project, and specifically contributed sensor design, characterization, and implementation for applications. Each sensor features a single three-axis taxel on the volar region of the fingertip, and a single-axis taxel on the end of the fingertip. Intended applications for this sensor are in grasping force control at the fingertips, automatic tactile grasp stability assesment, and general environmental exploration. The sensor is calibrated to forces up to 1.75 N, but is durable to overload force anticipated in active use upwards of 15-20 N. Data is communicated wirelessly in real time using a readout board integrated into the back of the hand, with a range of up to 10 m (Bluetooth low-energy).<br>
+      Sensor created in 2024/2025, lead by Chrys Morton.
+    </p>
+    </div>
+    <br>
+    
+    <div>
+      <p style="font-size: 20px">
         <strong>Three-Axis Sensors for Fingertips</strong><br>
         <img src="./images/fingertip_3axis.PNG" width="250" />
       </p>
@@ -108,7 +143,7 @@
             <td>2.3&nbsp;mm</td>
             <td>5&nbsp;mm</td>
             <td>34&nbsp;Hz</td>
-            <td>7.5 x 17.5 x 2.5&nbsp;mm<sup>3</sup></td>
+            <td>7.5 x 17.5&nbsp;mm<sup>2</sup></td>
           </tr>
         </table>
       <br>
@@ -141,11 +176,11 @@
             <td>2.4&nbsp;mm</td>
             <td>6&nbsp;mm</td>
             <td>50&nbsp;Hz</td>
-            <td>45 x 18 x 2.5&nbsp;mm<sup>3</sup></td>
+            <td>45 x 18&nbsp;mm<sup>2</sup></td>
           </tr>
         </table>
       <br>
-      These sensors were developed in collaboration with the Honda Research Institute at Honda Japan for use in the Avatar humanoid robot project. For this project I lead a team of five students (three undergraduate, two graduate) and contributed to project conceptualization and negotiation with Honda Japan, sensor design, characterization, and system coding, and presentation of deliverables across an 8-month period - simultaneous with the palm sensors. The sensors consist of two three-axis sensing elements bridging between the metacarpal and proximal phalanges of the hand with a single three-axis sensing region on each (two total per sensor). The phalange sensors operate in a moderate-force range up to 10 N for intermediate interactions that include contact with the fingers such as holding a cup without it slipping or determining contact areas of a held object with the hand. It is characterized to force ranges up to 10 N and conforms to curvatures as small as 6 mm without deteriorating sensor function. The sensor was successfully implemented in an Avatar hand prototype by the Honda Research Institute during the collaboration, allowing for three-axis force vectors to be measured from the hand. The core design goals of this sensor were to demonstrate the bridging multiple distinct sensor units across joints and on different curvatures, with no signal disruption from motion. Data is communicated wirelessly using Bluetooth Low Energy or with a hard connection using SPI or UART.<br>
+      These sensors were developed in collaboration with the Honda Research Institute at Honda Japan for use in the Avatar humanoid robot project. For this project I lead a team of five students (three undergraduate, two graduate) and contributed to project conceptualization and negotiation with Honda Japan, sensor design, characterization, and system coding, and presentation of deliverables across an 8-month period - simultaneous with the palm sensors. The sensors consist of two three-axis sensing elements bridging between the metacarpal and proximal phalanges of the hand with a single three-axis sensing region on each (two total per sensor). The phalange sensors operate in a moderate-force range up to 10 N for intermediate interactions that include contact with the fingers such as holding a cup without it slipping or determining contact areas of a held object with the hand. It is characterized to force ranges up to 10 N and conforms to curvatures as small as 6 mm without deteriorating sensor function. The sensor was successfully implemented in an Avatar hand prototype (pictured) by the Honda Research Institute during the collaboration, allowing for three-axis force vectors to be measured from the hand. The core design goals of this sensor were to demonstrate the bridging multiple distinct sensor units across joints and on different curvatures, with no signal disruption from motion. Data is communicated wirelessly using Bluetooth Low Energy or with a hard connection using SPI or UART.<br>
       Sensor created in 2021-2023, lead by Chrys Morton in collaboration with the Honda Research Institute.
     </p>
     </div>
@@ -169,20 +204,54 @@
               <th>Dimensions</th>
             </tr>
             <tr>
-              <td>0.2-50&nbsp;N</td>
+              <td>0.0175-10&nbsp;N</td>
               <td></td>
               <td>4&nbsp;mm</td>
               <td>6&nbsp;mm</td>
               <td>12&nbsp;Hz</td>
-              <td>30 x 26 x 4&nbsp;mm<sup>3</sup></td>
+              <td>30 x 26&nbsp;mm<sup>2</sup></td>
             </tr>
           </table>
         <br>
-        These sensors were developed in collaboration with the Honda Research Institute at Honda Japan for use in the Avatar humanoid robot project. For this project I lead a team of five students (three undergraduate, two graduate) and contributed to project conceptualization and negotiation with Honda Japan, sensor design, characterization, and system coding, and presentation of deliverables across an 8-month period - simultaneous with the phalange sensors. This design combines two three-axis sensor units into one soft unit that fits to the different regions of the Avatar robot palm, with five sensors used to cover the entire palmar region. The palm sensors function at moderate-to-high forces up to 50 N to measure multi-axis high force interactions such as grasping and lifting heavy objects. To accommodate higher forces compared to other sensors the palmar units use a two-stage dielectric architecture with a stiffer lower stage and softer upper stage. Novel dielectric design was informed by COMSOL simulations and uses changing structure only, so the overall sensor remains homogenous in material. The sensor was successfully implemented in an Avatar hand prototype by the Honda Research Institute during the collaboration, allowing for three-axis force vectors to be measured from the hand. The core design goals of this sensor were to demonstrate how dielectric structure can be used to increase the overall force range of the device while preserving low force normal and shear performance, increasing the available dynamic range for the design space. Data is communicated wirelessly using Bluetooth Low Energy or with a hard connection using SPI or UART. <br>
+        These sensors were developed in collaboration with the Honda Research Institute at Honda Japan for use in the Avatar humanoid robot project. For this project I lead a team of five students (three undergraduate, two graduate) and contributed to project conceptualization and negotiation with Honda Japan, sensor design, characterization, and system coding, and presentation of deliverables across an 8-month period - simultaneous with the phalange sensors. This design combines two three-axis sensor units into one soft unit that fits to the different regions of the Avatar robot palm, with five sensors used to cover the entire palmar region. The palm sensors function at moderate-to-high forces up to 50 N to measure multi-axis high force interactions such as grasping and lifting heavy objects. To accommodate higher forces compared to other sensors the palmar units use a two-stage dielectric architecture with a stiffer lower stage and softer upper stage. Novel dielectric design was informed by COMSOL simulations and uses changing structure only, so the overall sensor remains homogenous in material. The sensor was successfully implemented in an Avatar hand prototype (pictured) by the Honda Research Institute during the collaboration, allowing for three-axis force vectors to be measured from the hand. The core design goals of this sensor were to demonstrate how dielectric structure can be used to increase the overall force range of the device while preserving low force normal and shear performance, increasing the available dynamic range for the design space. Data is communicated wirelessly using Bluetooth Low Energy or with a hard connection using SPI or UART. <br>
         Sensor created in 2021-2023, lead by Chrys Morton in collaboration with the Honda Research Institute.
       </p>
       </div>
     </div>
+  <div>
+      <p style="font-size: 20px">
+        <strong>Single-Axis Sensors for Fingertips</strong><br>
+        <!-- <img src="./images/fingertip_3axis.PNG" width="250" /> -->
+      </p>
+    </div>
+    <div>
+      <p>
+        <br><br>Sensor Specifications<br>
+        <table style="width: 450px">
+          <tr>
+            <th>Range</th>
+            <th>Sensitivity</th>
+            <th>Thickness</th>
+            <th>Resolution</th>
+            <th>Refresh Rate</th>
+            <th>Dimensions</th>
+          </tr>
+          <tr>
+            <td>0.0178-1.75&nbsp;N</td>
+            <td></td>
+            <td>2.2&nbsp;mm</td>
+            <td>1.5&nbsp;mm</td>
+            <td>3&nbsp;Hz</td>
+            <td>14 x 19&nbsp;mm<sup>2</sup></td>
+          </tr>
+        </table>
+      <br>
+      These sensors were developed in collaboration with the Honda Research Institute at Honda Japan for use in the Avatar humanoid robot project. For this project I lead a team of five students (two undergraduate, three graduate) and contributed to project conceptualization and negotiation with Honda Japan, sensor design, characterization, and system coding, and presentation of deliverables across an 8-month period. Single-axis sensors were explored for implementation on a complex multi-curvature surfaces, particularly conforming to the curvature of a humanoid fingertip. I lead the overall project from conceptualization to delivery, including exploring and refining different sensor designs from simulation to practical implementation to find the most viable approach. These sensors use kirigami (bending and cutting) and shape-casting to produce a smooth multi-curvature biomimetic sensor surface. Aside from complex shape conformation the sensor has a high sensitivity to force and relatively small inter-taxel pitch for a capacitive sensor. The goal of this work was to integrate high-resolution sensing into the fingertip to provide information on objects during grasping and dexterous in-hand manipulation such as rotating an object in the hand or identifying an object from tactile information alone. A preliminary version of the high-density single-axis array was also developed that has a similar form factor but fits onto monoclastic curvatures with similar size and sensitivity. The core design goals of this stage of collaboration were to demonstrate a method to conform the sensors down to a complex curvature, and create high-density high-sensitivity capacitive sensing for low forces.<br>
+      Sensor developed in 2024-2025, lead by Chrys Morton.<br>
+      Due to ongoing publishing efforts, no image is currently available of the device.
+    </p>
+    </div>
+    <br>
 </div>
   
 <div class="footer">
